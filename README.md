@@ -396,8 +396,10 @@ Ver la [sección 9](#9-verificación-de-la-arquitectura-con-comandos).
 ### Aportes del equipo
 | Integrante | Aportes |
 |---|---|
-| Marbel Alexandra Garavito Cordero | _completar_ |
-| David Felipe Ruiz Reyes | _completar_ |
+| Marbel Alexandra Garavito Cordero | Desarrollo de los puntos del laboratorio: control manual, figuras, letras y sistema líder-seguidor en Python; pruebas y capturas de evidencia. |
+| David Felipe Ruiz Reyes | Creación y organización del repositorio de GitHub: estructura de carpetas, README y documentación. |
+
+Finalmente, nos reunimos para integrar todas las partes, probar la solución completa en ROS 2 Lyrical y revisar juntos la documentación.
 
 ---
 
